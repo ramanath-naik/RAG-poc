@@ -11,3 +11,7 @@ python-dotenv
 langgraph
 langchain-huggingface
 langsmith
+langchain-chroma
+langchain-text-splitters
+beautifulsoup4
+requests

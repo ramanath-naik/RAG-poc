@@ -2,6 +2,7 @@
 .venv/
 
 data/vector_store/
+data/vector_store_web_eval/
 faiss_store/
 
 __pycache__/
